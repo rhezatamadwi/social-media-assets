@@ -1,5 +1,7 @@
 # Single image post — single-kosakata-jepang-jlpt-n5-cuaca-5f250aa
 
+Status: feed terjadwal Minggu, 29 November 2026 20:00 WIB · post ID `6b0b70a66deb644351ef3031` · 1 gambar · Story 20:15 WIB · post ID `6b0b70b01a50ad40507c7e12` · 1 gambar
+
 ## On-image copy
 
 - Kicker: `JLPT N5 · CUACA`

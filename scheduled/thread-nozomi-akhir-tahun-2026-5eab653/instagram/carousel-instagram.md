@@ -1,5 +1,7 @@
 # Carousel Instagram: Nozomi Tanpa Gerbong Bebas 25 Desember 2026
 
+Status: feed terjadwal Minggu, 29 November 2026 19:30 WIB · post ID `6b0b70a61a50ad40507c7aa1` · 9 slide · Story 19:45 WIB · post ID `6b0b70b01a50ad40507c7e32` · 9 gambar
+
 Sumber: `jalan2jepang/reviewed/thread-nozomi-akhir-tahun-2026-5eab653/threads/draft.md`
 Format: 9 slide, 1080 × 1350. Cover word: **gerbong**.
 
