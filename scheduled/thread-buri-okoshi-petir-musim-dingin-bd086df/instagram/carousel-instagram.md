@@ -1,5 +1,7 @@
 # Carousel Instagram: Buri Okoshi, Petir Musim Dingin Penanda Buri
 
+Status: terjadwal Selasa, 1 Desember 2026 19:30 WIB · Buffer 6b0e1540cc1c975dc3710aeb · 9 slide
+
 Sumber: `jalan2jepang/reviewed/thread-buri-okoshi-petir-musim-dingin-bd086df/` (X/draft.md, threads/draft.md, research.md)
 Format: 9 slide, 1080 × 1350. Cover word: **buri**.
 

@@ -1,5 +1,7 @@
 # Single image post — single-kosakata-jepang-jlpt-n5-bagian-tubuh-0111885
 
+Status: terjadwal Selasa, 1 Desember 2026 20:00 WIB · Buffer 6b0e1544cc1c975dc3710c8e · 1 gambar
+
 ## On-image copy
 
 - Kicker: `KOSAKATA JLPT N5`
