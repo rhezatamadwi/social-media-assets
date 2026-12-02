@@ -1,5 +1,8 @@
 # Carousel Instagram: Kata Tahun Ini Jepang 2026, りくりゅう
 
+Status: terjadwal Rabu, 2 Desember 2026 19:30 WIB · Buffer 6b0f90b7c64318af5263e0e0 · 9 slide
+Status Story: terjadwal Rabu, 2 Desember 2026 19:45 WIB · Buffer 6b0f90bff77e1a4f4aa8b339 · 9 gambar
+
 Sumber: `jalan2jepang/reviewed/thread-rikuryu-kata-tahun-ini-2026-108d588/threads/draft.md`
 Format: 9 slide, 1080 × 1350. Cover word: **medali**.
 

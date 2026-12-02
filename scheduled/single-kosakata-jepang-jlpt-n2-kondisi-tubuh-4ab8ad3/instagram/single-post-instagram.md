@@ -1,5 +1,8 @@
 # Single image post — Kosakata JLPT N2: kondisi tubuh
 
+Status: terjadwal Rabu, 2 Desember 2026 20:00 WIB · Buffer 6b0f90b7c64318af5263e0c3 · 1 gambar
+Status Story: terjadwal Rabu, 2 Desember 2026 20:15 WIB · Buffer 6b0f90bf667b9591ec07b74e · 1 gambar
+
 Sumber: `jalan2jepang/reviewed/single-kosakata-jepang-jlpt-n2-kondisi-tubuh-4ab8ad3/threads/draft.md`
 Format: 1 gambar, 1080 × 1350.
 
