@@ -1,5 +1,8 @@
 # Carousel Instagram: Malam Tahun Baru di Odaiba 2026
 
+Status: terjadwal Kamis, 3 Desember 2026 19:30 WIB · Buffer 6b10b7b5560f413bec7262e4 · 9 slide
+Status Story: terjadwal Kamis, 3 Desember 2026 19:45 WIB · Buffer 6b10b7c5cc18dc552b89da1b · 9 gambar
+
 Sumber: `jalan2jepang/reviewed/thread-malam-tahun-baru-odaiba-2026-62d8c37/threads/draft.md`
 Format: 9 slide, 1080 × 1350. Cover word: **tiket**.
 

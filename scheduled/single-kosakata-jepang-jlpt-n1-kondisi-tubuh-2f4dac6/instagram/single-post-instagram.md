@@ -1,5 +1,8 @@
 # Single image post — Kosakata Jepang JLPT N1: Kondisi Tubuh
 
+Status: terjadwal Kamis, 3 Desember 2026 20:00 WIB · Buffer 6b10b7b9fefc08f77449a3af · 1 gambar
+Status Story: terjadwal Kamis, 3 Desember 2026 20:15 WIB · Buffer 6b10b7c8cc18dc552b89dc38 · 1 gambar
+
 Sumber: `jalan2jepang/reviewed/single-kosakata-jepang-jlpt-n1-kondisi-tubuh-2f4dac6/threads/draft.md`
 
 ## On-image copy
