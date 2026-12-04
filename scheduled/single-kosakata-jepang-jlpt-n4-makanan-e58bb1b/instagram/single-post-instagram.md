@@ -1,5 +1,8 @@
 # Single image post — Kosakata Jepang JLPT N4: Makanan
 
+Status: terjadwal Jumat, 4 Desember 2026 20:00 WIB · post ID 6b12089f714919c4a8505364 · 1 gambar
+Status Story: terjadwal Jumat, 4 Desember 2026 20:15 WIB · post ID 6b1208aa5d26d3b54ceac613 · 1 gambar
+
 Sumber: `jalan2jepang/reviewed/single-kosakata-jepang-jlpt-n4-makanan-e58bb1b/threads/draft.md`
 
 ## On-image copy

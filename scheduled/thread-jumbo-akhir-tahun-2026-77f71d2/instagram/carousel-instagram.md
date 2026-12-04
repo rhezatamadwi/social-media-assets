@@ -1,5 +1,8 @@
 # Carousel Instagram: Jumbo Akhir Tahun Jepang 2026
 
+Status: terjadwal Jumat, 4 Desember 2026 19:30 WIB · post ID 6b12089a714919c4a8505164 · 9 slide
+Status Story: terjadwal Jumat, 4 Desember 2026 19:45 WIB · post ID 6b1208a7bc85def9b1901d70 · 9 gambar
+
 Sumber: `jalan2jepang/reviewed/thread-jumbo-akhir-tahun-2026-77f71d2/threads/draft.md` dan `research.md`
 Format: 9 slide, 1080 × 1350. Cover word: **tiket**.
 
