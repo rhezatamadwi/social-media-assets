@@ -1,6 +1,8 @@
 # Single image post — Kosakata Jepang JLPT N4: Kereta
 
-Sumber: `jalan2jepang/reviewed/single-kosakata-jepang-jlpt-n4-kereta-9112961/threads/draft.md`
+Sumber: `jalan2jepang/scheduled/single-kosakata-jepang-jlpt-n4-kereta-9112961/threads/draft.md`
+Status: terjadwal Sabtu, 5 Desember 2026 20:00 WIB · Buffer 6b1359a2eaa13026b6239d11 · 1 gambar
+Status Story: terjadwal Sabtu, 5 Desember 2026 20:15 WIB · Buffer 6b1359aca9e9f3efc0e74ace · 1 gambar
 
 ## On-image copy
 

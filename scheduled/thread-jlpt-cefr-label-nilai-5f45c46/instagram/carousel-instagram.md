@@ -1,6 +1,8 @@
 # Carousel Instagram — Label CEFR di sertifikat JLPT
 
-Sumber: `jalan2jepang/reviewed/thread-jlpt-cefr-label-nilai-5f45c46/threads/draft.md` dan `research.md`
+Sumber: `jalan2jepang/scheduled/thread-jlpt-cefr-label-nilai-5f45c46/threads/draft.md` dan `research.md`
+Status: terjadwal Sabtu, 5 Desember 2026 19:30 WIB · Buffer 6b1359a2a9e9f3efc0e74569 · 9 slide
+Status Story: terjadwal Sabtu, 5 Desember 2026 19:45 WIB · Buffer 6b1359ac7dfe7571aa125686 · 9 gambar
 
 ## Slide
 
