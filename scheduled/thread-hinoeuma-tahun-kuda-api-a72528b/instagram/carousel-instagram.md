@@ -2,6 +2,7 @@
 
 Sumber: `jalan2jepang/reviewed/thread-hinoeuma-tahun-kuda-api-a72528b/research.md` dan `threads/draft.md`
 Format: 9 slide, 1080 × 1350. Cover word: **api**.
+Status: terjadwal Minggu, 6 Desember 2026 19:30 WIB · post ID `6b14ab7e8f3fff7d72a2be67` · 9 slide
 
 ## Slide
 

@@ -2,6 +2,7 @@
 
 Sumber: `jalan2jepang/reviewed/single-kosakata-jepang-jlpt-n3-kondisi-tubuh-da8d514/X/draft.md`
 Format: 1 gambar, 1080 × 1350. Visual: termometer.
+Status: terjadwal Minggu, 6 Desember 2026 20:00 WIB · post ID `6b14ab84917a597feb719ca6` · 1 gambar
 
 ## On-image copy
 
