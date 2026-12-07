@@ -2,6 +2,8 @@
 
 Sumber: `jalan2jepang/reviewed/single-kosakata-jepang-jlpt-n3-cuaca-5382039/X/draft.md`
 Format: 1 gambar, 1080 × 1350. Visual: payung.
+Status: single image terjadwal Senin, 7 Desember 2026 20:00 WIB · Buffer 6b15fde4e154bdb5d43618e4 · 1 gambar
+Status: story terjadwal Senin, 7 Desember 2026 20:15 WIB · Buffer 6b15fdede64ea5ccb4f8a78d · 1 gambar
 
 ## On-image copy
 

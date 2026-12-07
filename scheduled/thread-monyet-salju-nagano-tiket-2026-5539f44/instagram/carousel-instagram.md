@@ -2,6 +2,8 @@
 
 Sumber: `jalan2jepang/reviewed/thread-monyet-salju-nagano-tiket-2026-5539f44/threads/draft.md` dan `research.md`
 Format: 9 slide, 1080 × 1350. Kata kunci cover: **tiket**.
+Status: carousel feed terjadwal Senin, 7 Desember 2026 19:30 WIB · Buffer 6b15fddfae5ec0475a7ee5df · 9 slide
+Status: story terjadwal Senin, 7 Desember 2026 19:45 WIB · Buffer 6b15fded16d4a81b5a04d09e · 9 gambar
 
 ## Slide
 
