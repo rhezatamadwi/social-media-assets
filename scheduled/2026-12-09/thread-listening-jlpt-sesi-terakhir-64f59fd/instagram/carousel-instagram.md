@@ -1,5 +1,7 @@
 # Carousel Instagram — Listening JLPT, sesi terakhir jam 18.15
 
+Status: terjadwal Rabu, 9 Desember 2026 · 19:30 WIB · Buffer 6b18a109a02a31f15ad5ce9f · 9 slide; Story 19:45 WIB · Buffer 6b18a11ac3b2b8bca2053654 · 9 gambar
+
 Sumber: `jalan2jepang/reviewed/2026-12-09/thread-listening-jlpt-sesi-terakhir-64f59fd/threads/draft.md` dan `research.md`
 Format: 9 slide, 1080 × 1350. Kata kunci cover: **jam**.
 

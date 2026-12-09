@@ -1,5 +1,7 @@
 # Single image post — Kosakata JLPT N1 soal makanan
 
+Status: terjadwal Rabu, 9 Desember 2026 · 20:00 WIB · Buffer 6b18a10ec3b2b8bca2051f60 · 1 gambar; Story 20:15 WIB · Buffer 6b18a11ac3b2b8bca2053621 · 1 gambar
+
 ## On-image copy
 
 - Kicker: KOSAKATA JLPT N1
