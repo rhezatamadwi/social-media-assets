@@ -1,5 +1,7 @@
 # Single image post — single-kosakata-jepang-jlpt-n4-perjalanan-046fde4
 
+Status: terjadwal Jumat, 1 Januari 2027, 20:00 WIB · Buffer · 1 gambar
+
 Sumber: `jalan2jepang/reviewed/2027-01-01/single-kosakata-jepang-jlpt-n4-perjalanan-046fde4/threads/draft.md`.
 
 ## On-image copy

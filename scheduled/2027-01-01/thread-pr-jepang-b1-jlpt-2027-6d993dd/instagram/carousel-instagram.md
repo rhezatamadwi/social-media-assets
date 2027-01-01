@@ -1,5 +1,7 @@
 # Carousel Instagram — thread-pr-jepang-b1-jlpt-2027-6d993dd
 
+Status: terjadwal Jumat, 1 Januari 2027, 19:30 WIB · Buffer · 9 slide
+
 Sumber: `jalan2jepang/reviewed/2027-01-01/thread-pr-jepang-b1-jlpt-2027-6d993dd/` (research.md + threads/draft.md).
 Kata kunci cover: **Sertifikat** (sertifikat line-art dengan stempel merah).
 
