@@ -1,5 +1,7 @@
 # Single image post — single-kosakata-jepang-jlpt-n5-perjalanan-00fadd2
 
+Status: terjadwal Sabtu, 2 Januari 2027, 20:00 WIB · Buffer · 1 gambar
+
 Sumber: `jalan2jepang/reviewed/2027-01-02/single-kosakata-jepang-jlpt-n5-perjalanan-00fadd2/threads/draft.md`.
 
 ## On-image copy

@@ -1,5 +1,7 @@
 # Carousel Instagram — thread-hatsuhinode-flight-2027-b48dac3
 
+Status: terjadwal Sabtu, 2 Januari 2027, 19:30 WIB · Buffer · 9 slide
+
 Sumber: `jalan2jepang/reviewed/2027-01-02/thread-hatsuhinode-flight-2027-b48dac3/` (research.md + threads/draft.md).
 Kata kunci cover: **Pesawat** (pesawat line-art dengan ekor merah).
 
